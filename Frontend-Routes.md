@@ -1,7 +1,7 @@
 ## `/`
 This is the landing page where a user has to log in if they are a user, if not they will need to sign up with a trial (infinite scrolling).
 
-## '/login'
+## `/login`
 This is the page where users login or join the site for a trial period.
 
 ## `/profile/:id`
