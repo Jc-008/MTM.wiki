@@ -22,7 +22,7 @@ MT-Pass, a [classpass](https://classpass.com/) clone, a website to set your rese
 * Ability to buy credits so you can reserve and attend a class at a particular gym
 * Credit count on top to show the amount of credits you have remaining
 
-### 7. Profile Page
+#### 7. Profile Page
 * View profile, showing your credits and liked classes you want to join 
 
 # Bonus MVP
