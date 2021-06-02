@@ -43,14 +43,14 @@ This web app uses the following API routes to dynamically update the page to cre
 #### `api/class/:id`
 - **GET** - Retrieves a specific class page
 - **PATCH** - Updates a class's details
-- **DELETE** - Deletes a class
+- **DELETE** - Deletes a class (if business user is logged in)
 
 
 # gym
 #### `api/gym/:id`
 - **GET** - Retrieves a specific gym page
 - **PATCH** - Updates a gym's details
-- **DELETE** - Deletes a gym
+- **DELETE** - Deletes a gym (if business user is logged in)
 
 # location --- Not sure if I need this yet
 #### `api/class/:id/location`
