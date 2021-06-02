@@ -6,10 +6,11 @@
 
 #### 2. Hosting on Heroku  & Cloudinary / AWS
 
-#### 3. Browse gyms
+#### 3A. Browse gyms (as a user)
 * Browse for any gym that participates with MT-Pass.
-#### 3B. Business Owner
-* Add, edit, build a class event
+
+#### 3B. Business Owner User
+* Add, edit, delete a class or gym
 
 #### 4. Reserve for a class
 * Register for a class
