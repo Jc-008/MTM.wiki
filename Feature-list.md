@@ -10,6 +10,8 @@ MT-Pass, a [classpass](https://classpass.com/) clone, a website to set your rese
 
 #### 3. Browse gyms
 * Browse for any gym that participates with MT-Pass.
+#### 3B. Business Owner
+* Add, edit, build a class event
 
 #### 4. Search for a specific class
 * Search for a class based on location.
