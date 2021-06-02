@@ -31,6 +31,7 @@ This web app uses the following API routes to dynamically update the page to cre
 - **DELETE** - Deletes a favorite class in a user's favorite's list
 
 
+
 # Search
 
 ### `api/search/gym`
