@@ -2,58 +2,58 @@
 This web app uses the following API routes to dynamically update the page to create a single-page app-like feel for the user for specific features.
 
 # Session
-
-### `api/auth/login`
+#### `api/auth/login`
 - **POST** - Creates an existing user's session (`/login`)
 
-### `api/auth/logout`
+#### `api/auth/logout`
 - **DELETE** - Deletes the current user's session (`/login`)
 
-### `api/auth/sign-up`
+#### `api/auth/sign-up`
 - **POST** - Creates a new user's session (`/sign-up`)
 
 
 
 # Users
-
-### `api/users`
+#### `api/users`
 - **POST** - Creates a user
 
-### `api/users/:id`
+#### `api/users/:id`
 - **GET** - Retrieves a user's profile
 - **PATCH** - Updates a user's profile details
 - **DELETE** - Deletes a user account
 
-### `api/users/:id/favorite`
+#### `api/users/:id/favorite`
 - **GET** - Retrieves all favorite classes in a user's favorite's list
 
-### `api/users/:id/favorite/:id`
+#### `api/users/:id/favorite/:id`
 - **DELETE** - Deletes a favorite class in a user's favorite's list
 
 
 
 # Search
+#### `api/search/gym`
+- **GET** - a list of gyms
 
-### `api/search/gym`
-- **GET** -  a list of gyms
-
-### `api/search/classes`
+#### `api/search/classes`
 - **GET** - a list of classes
 
 
 
-
-# Products
-
-#### `api/products/:productId`
-- **GET** - Retrieves a specific product
-- **PATCH** - Updates a product's details, such as quantity and picture
-- **DELETE** - Deletes a product
+# Class
+#### `api/class/:id`
+- **GET** - Retrieves a specific class page
+- **PATCH** - Updates a class's details
+- **DELETE** - Deletes a class
 
 
+# gym
+#### `api/gym/:id`
+- **GET** - Retrieves a specific gym page
+- **PATCH** - Updates a gym's details
+- **DELETE** - Deletes a gym
 
-
-# Orders
-#### `api/users/:id/orders`
-- **GET** - Retrieves a user's orders
-- **POST** - Creates a new order for a user
+# location --- Not sure if I need this yet
+#### `api/class/:id/location`
+- **GET** - Retrieves a specific class page
+#### `api/class/:id/location`
+- **GET** - Retrieves a specific class page
