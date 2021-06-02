@@ -46,7 +46,7 @@ This web app uses the following API routes to dynamically update the page to cre
 - **DELETE** - Deletes a class (if business user is logged in)
 
 
-# gym
+# Gym
 #### `api/gym/:id`
 - **GET** - Retrieves a specific gym page
 - **PATCH** - Updates a gym's details (if business user is logged in)
