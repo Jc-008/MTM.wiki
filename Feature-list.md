@@ -1,7 +1,5 @@
 # MVP List
 
-MTM (MuayThaiMayhem), a [classpass](https://classpass.com/) LIKE clone, a website to reserve your classes different certain Muay Thai gyms without needing to be a member of that particular gym!
-
 #### 1. New Account Creation
 * Have a demo button (guest button).
 * Users can try for free, log in, and log out.
