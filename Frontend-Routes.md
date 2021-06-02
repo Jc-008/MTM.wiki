@@ -6,20 +6,14 @@ This page will be very similar to FB's splash page. (minimal splash page with lo
 This is the page you see banners and other the parts of the site that is clickable. 
 
 ## `/profile/:id`
-This is the page where the user is able to view their name, location, Upcoming, Attended, Favorites.
-
-## `/Upcoming`
-This page displays all the classes the user has Upcoming.
-
-## `/Attended`
-This page displays all the classes the user has Attended.
-
-## `/Favorites`
-This page displays all the classes the user has favorited.
+This is the page where the user is able to display their name, location, Upcoming, Attended(stretch), Favorites.
 
 ## `/search`
 This page displays the classes based on the search term.
 
+## `/class/:id`
+This page displays the information about the glass and all the intricate details.
+
 ## `/checkout`
-This page displays the checkout page with the credit card information form, address and credentials need for payment.
+This page displays the checkout page with the credit card information form, address and credentials need for payment. (stretch)
 
