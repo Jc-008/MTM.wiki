@@ -6,7 +6,7 @@ MT-Pass, a [classpass](https://classpass.com/) clone, a website to set your rese
 * Have a demo button (guest button).
 * Users can try for free, log in, and log out.
 
-#### 2. Hosting on Heroku / Cloudinary / AWS
+#### 2. Hosting on Heroku  & Cloudinary / AWS
 
 #### 3. Browse gyms
 * Browse for any gym that participates with MT-Pass.
