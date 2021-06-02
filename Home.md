@@ -1,6 +1,6 @@
-# Welcome to the MT-Pass wiki!
+# Welcome to the TK-Fit wiki!
 
-MT-Pass, a [classpass](https://classpass.com/) clone, a website to set your reservation to certain Muay Thai gyms without needing to be a member of that particular gym!
+TK-Fit, a [classpass](https://classpass.com/) clone, a website to set your reservation to certain Muay Thai gyms without needing to be a member of that particular gym!
 
 ## [Feature List](https://github.com/Jc-008/MT-Pass/wiki/Feature-list)
 List of features needed for the minimum viable product, MVP.
