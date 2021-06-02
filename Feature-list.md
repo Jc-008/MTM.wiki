@@ -1,6 +1,6 @@
 # MVP List
 
-MT-Pass, a [classpass](https://classpass.com/) clone, a website to set your reservation to certain Muay Thai gyms without needing to be a member of that particular gym.
+MTM (MuayThaiMayhem), a [classpass](https://classpass.com/) LIKE clone, a website to reserve your classes different certain Muay Thai gyms without needing to be a member of that particular gym!
 
 #### 1. New Account Creation
 * Have a demo button (guest button).
